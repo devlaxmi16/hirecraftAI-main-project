@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+.vscode/
+*.db
+DOC-20260327-WA0000.pdf
